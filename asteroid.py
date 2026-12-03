@@ -3,8 +3,10 @@ from circleshape import CircleShape
 from constants import LINE_WIDTH, ASTEROID_MAX_RADIUS, ASTEROID_MIN_RADIUS
 from logger import log_event
 import random
+from typing import Any
 
 class Asteroid(CircleShape):
+    containers: tuple[Any, ...] = ()
     def __init__(self, x: float, y: float, radius: float):
         super().__init__(x, y, radius)
     
